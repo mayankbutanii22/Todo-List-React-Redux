@@ -1,0 +1,50 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding-left: 10px;
+  text-align: left;
+}
+.table td {
+  height: 20px;
+}
+
+.table th {
+  background: #2c3e50;
+  color: white;
+}
+
+.editBtn {
+
+  background: #f1c40f;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.deleteBtn {
+  margin-top: 20px;
+  background: #e74c3c;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  margin-top: 20px;
+}
+

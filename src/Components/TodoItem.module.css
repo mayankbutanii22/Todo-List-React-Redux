@@ -1,0 +1,8 @@
+.item { display:flex; justify-content:space-between; align-items:center; padding:10px; border-radius:8px; border:1px solid rgba(15,23,42,0.04); }
+.left { display:flex; gap:10px; align-items:center; }
+.meta { display:flex; flex-direction:column; }
+.name { font-weight:600; color:#0f172a; }
+.age { font-weight:400; color:#94a3b8; font-size:13px; }
+.info { font-size:13px; color:#475569; }
+.actions { display:flex; gap:8px; }
+.icon { padding:6px 10px; border-radius:8px; border:1px solid rgba(15,23,42,0.06); background:transparent; }

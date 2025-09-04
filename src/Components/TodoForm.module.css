@@ -1,0 +1,7 @@
+.form { background:#fff; padding:16px; border-radius:10px; box-shadow: 0 6px 18px rgba(2,6,23,0.04); }
+.form h3 { margin:0 0 10px; }
+.form label { display:block; margin-bottom:8px; font-size:13px; color:#334155; }
+.form input { width:100%; padding:10px 12px; margin-top:6px; border-radius:8px; border:1px solid rgba(15,23,42,0.06); }
+.row { display:flex; gap:8px; margin-top:12px; }
+.primary { flex:1; padding:10px; border-radius:8px; background:linear-gradient(90deg,#06b6d4,#3b82f6); color:white; border:none; }
+.ghost { padding:10px; border-radius:8px; background:transparent; border:1px solid rgba(15,23,42,0.06); }
